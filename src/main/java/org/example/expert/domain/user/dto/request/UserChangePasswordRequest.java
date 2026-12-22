@@ -16,6 +16,6 @@ public class UserChangePasswordRequest {
     private String oldPassword;
     @NotBlank
     @Size(min = 8, message = "새 비밀번호는 8자 이상이여야 합니다.")
-    @Pattern(regexp = "(.*\\\\d.*)(.*[A-Z].*)", message = "새 비밀번호는 대문자와 숫자를 포함해야 합니다.")
+    @Pattern(regexp = "(.*\\d.*)(.*[A-Z].*)", message = "새 비밀번호는 대문자와 숫자를 포함해야 합니다.")
     private String newPassword;
 }
